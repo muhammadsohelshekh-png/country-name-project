@@ -1,0 +1,1 @@
+This project is a simple country search web app. When the link is opened, a dialog box asks the user to enter a letter. After typing, it displays all countries starting with that letter. Built using HTML, CSS, and JavaScript, it provides a fast, interactive, and user-friendly experience.
