@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> ghar kaa kaam </title>
+
+    <!-- 🔥(Center Box Styling Only) -->
+    <style>
+        body{
+            text-align: center;
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .result-box{
+            display: inline-block;
+            padding: 25px;
+            margin-top: 40px;
+            background: linear-gradient(to right, #ff9966, #ff5e62);
+            color: white;
+            border-radius: 15px;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+        }
+    </style>
+    <!-- 🔥 End -->
+</head>
+    
+<body>
+
+<script>
+
+country = prompt("Type any Letter for country name list");
+
+// 🔥 double letter condition (Validation Start)
+if(country === null || country.trim() === ""){
+    document.write("<div class='result-box'><h1>Please enter a letter</h1></div>");
+}
+else if(country.length > 1){
+    document.write("<div class='result-box'><h1>You entered more than 1 letter</h1></div>");
+}
+else{
+// 🔥 double letter condition (Validation Start)
+    country = country.toLowerCase(); 
+
+    switch(country)
+        {
+         case 'a':
+            document.write("<div class='result-box'><h1>1. Afghanistan,<br> 2. Albania,<br> 3. Algeria,<br> 4. Andorra,<br> 5. Angola,<br> 6. Antigua and Barbuda,<br> 7. Argentina,<br> 8. Armenia,<br> 9. Australia,<br> 10. Austria,<br> 11. Azerbaijan.</h1></div>");break;     
+
+         case 'b':
+            document.write("<div class='result-box'><h1>1. Bahamas,<br> 2. Bahrain,<br> 3. Bangladesh,<br> 4. Barbados,<br> 5. Belarus,<br> 6. Belgium,<br> 7. Belize,<br> 8. Benin,<br> 9. Bhutan,<br> 10. Bolivia,<br> 11. Bosnia and Herzegovina,<br> 12. Botswana,<br> 13. Brazil,<br> 14. Brunei,<br> 15. Bulgaria,<br> 16. Burkina Faso,<br> 17. Burundi.</h1></div>");break;
+
+         case 'c':
+            document.write("<div class='result-box'><h1>1. Cambodia,<br> 2. Cameroon,<br> 3. Canada,<br> 4. Cape Verde,<br> 5. Central African Republic,<br> 6. Chad,<br> 7. Chile,<br> 8. China,<br> 9. Colombia,<br> 10. Comoros,<br> 11. Congo (Congo-Brazzaville),<br> 12. Costa Rica,<br> 13. Croatia,<br> 14. Cuba,<br> 15. Cyprus,<br> 16. Czechia (Czech Republic).</h1></div>");break;
+
+         case 'd':
+            document.write("<div class='result-box'><h1>1. Denmark,<br> 2. Djibouti,<br> 3. Dominica,<br> 4. Dominican Republic.</h1></div>");break;
+
+         case 'e':
+            document.write("<div class='result-box'><h1>1. Ecuador,<br> 2. Egypt,<br> 3. El Salvador,<br> 4. Equatorial Guinea,<br> 5. Eritrea,<br> 6. Estonia,<br> 7. Eswatini (formerly Swaziland),<br> 8. Ethiopia.</h1></div>");break;
+
+         case 'f':
+            document.write("<div class='result-box'><h1>1. Fiji,<br> 2. Finland,<br> 3. France.</h1></div>");break;
+
+         case 'g':
+            document.write("<div class='result-box'><h1>1. Gabon,<br> 2. Gambia,<br> 3. Georgia,<br> 4. Germany,<br> 5. Ghana,<br> 6. Greece,<br> 7. Grenada,<br> 8. Guatemala,<br> 9. Guinea,<br> 10. Guinea-Bissau,<br> 11. Guyana.</h1></div>");break;
+
+         case 'h':
+            document.write("<div class='result-box'><h1>1. Haiti,<br> 2. Honduras,<br> 3. Hungary.</h1></div>");break;
+
+         case 'i':
+            document.write("<div class='result-box'><h1>1. Iceland,<br> 2. India,<br> 3. Indonesia,<br> 4. Iran,<br> 5. Iraq,<br> 6. Ireland,<br> 7. Israel,<br> 8. Italy,<br> 9. Ivory Coast (Côte d'Ivoire).</h1></div>");break;
+
+         case 'j':
+            document.write("<div class='result-box'><h1>1. Jamaica,<br> 2. Japan,<br> 3. Jordan.</h1></div>");break;
+
+         case 'k':
+            document.write("<div class='result-box'><h1>1. Kazakhstan,<br> 2. Kenya,<br> 3. Kiribati,<br> 4. Korea (North Korea),<br> 5. Korea (South Korea),<br> 6. Kosovo,<br> 7. Kuwait,<br> 8. Kyrgyzstan.</h1></div>");break;
+
+         case 'l':
+            document.write("<div class='result-box'><h1>1. Laos,<br> 2. Latvia,<br> 3. Lebanon,<br> 4. Lesotho,<br> 5. Liberia,<br> 6. Libya,<br> 7. Liechtenstein,<br> 8. Lithuania,<br> 9. Luxembourg.</h1></div>");break;
+
+         case 'm':
+            document.write("<div class='result-box'><h1>1. Madagascar,<br> 2. Malawi,<br> 3. Malaysia,<br> 4. Maldives,<br> 5. Mali,<br> 6. Malta,<br> 7. Marshall Islands,<br> 8. Mauritania,<br> 9. Mauritius,<br> 10. Mexico,<br> 11. Micronesia,<br> 12. Moldova,<br> 13. Monaco,<br> 14. Mongolia,<br> 15. Montenegro,<br> 16. Morocco,<br> 17. Mozambique,<br> 18. Myanmar (Burma).</h1></div>");break;
+
+         case 'n':
+            document.write("<div class='result-box'><h1>1. Namibia,<br> 2. Nauru,<br> 3. Nepal,<br> 4. Netherlands,<br> 5. New Zealand,</h1></div>");break;
+
+         case 'o':
+            document.write("<div class='result-box'><h1>1. Oman.</h1></div>");break;
+
+         case 'p':
+            document.write("<div class='result-box'><h1>1. Pakistan,<br> 2. Palau,<br> 3. Palestine,<br> 4. Panama,<br> 5. Papua New Guinea,<br> 6. Paraguay,<br> 7. Peru,<br> 8. Philippines,<br> 9. Poland,<br> 10. Portugal.</h1></div>");break;
+
+         case 'q':
+            document.write("<div class='result-box'><h1>1. Qatar.</h1></div>");break;
+
+         case 'r':
+            document.write("<div class='result-box'><h1>1. Romania,<br> 2. Russia,<br> 3. Rwanda.</h1></div>");break;
+
+         case 's':
+            document.write("<div class='result-box'><h1>1. Saint Kitts and Nevis,<br> 2. Saint Lucia,<br> 3. Saint Vincent and the Grenadines,<br> 4. Samoa,<br> 5. San Marino,<br> 6. Sao Tome and Principe,<br> 7. Saudi Arabia,<br> 8. Senegal,<br> 9. Serbia,<br> 10. Seychelles,<br> 11. Sierra Leone,<br> 12. Singapore,<br> 13. Slovakia,<br> 14. Slovenia,<br> 15. Solomon Islands,<br> 16. Somalia,<br> 17. South Africa,<br> 18. South Sudan,<br> 19. Spain,<br> 20. Sri Lanka,<br> 21. Sudan,<br> 22. Suriname,<br> 23. Sweden,<br> 24. Switzerland,<br> 25. Syria.</h1></div>");break;
+
+         case 't':
+            document.write("<div class='result-box'><h1>1. Taiwan,<br> 2. Tajikistan,<br> 3. Tanzania,<br> 4. Thailand,<br> 5. Timor-Leste (East Timor),<br> 6. Togo,<br> 7. Tonga,<br> 8. Trinidad and Tobago,<br> 9. Tunisia,<br> 10. Turkey,<br> 11. Turkmenistan,<br> 12. Tuvalu.</h1></div>");break;
+
+         case 'u':
+            document.write("<div class='result-box'><h1>1. Uganda,<br> 2. Ukraine,<br> 3. United Arab Emirates (UAE),<br> 4. United Kingdom (UK),<br> 5. United States of America (USA),<br> 6. Uruguay,<br> 7. Uzbekistan.</h1></div>");break;
+
+         case 'v':
+            document.write("<div class='result-box'><h1>1. Vanuatu,<br> 2. Vatican City,<br> 3. Venezuela,<br> 4. Vietnam.</h1></div>");break;
+
+         case 'w':
+            document.write("<div class='result-box'><h1>1. Wales,<br> 2. Western Sahara,<br> 3. World.</h1></div>");break;
+
+         case 'x':
+            document.write("<div class='result-box'><h1>No countries start with the letter **X**.</h1></div>");break;
+
+         case 'y':
+            document.write("<div class='result-box'><h1>1. Yemen.</h1></div>");break;
+
+         case 'z':
+            document.write("<div class='result-box'><h1>1. Zambia,<br> 2. Zimbabwe.</h1></div>");break;
+
+         default:
+            document.write("<div class='result-box'><h1> Abe Saale Ye alphabet hai kyaa? </h1></div>");
+        }
+
+}
+
+</script>
+
+</body>
+</html>
